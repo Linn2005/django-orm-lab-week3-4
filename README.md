@@ -69,3 +69,4 @@ Expected query counts for Task 4.3: **5** (unoptimized), **1**
 ## Notes
 
 - `db.sqlite3` and `venv/` are excluded by `.gitignore`.
+- Part 6 (bonus challenge exercises): solutions and explanations are in `challenges.md`.
